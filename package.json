@@ -1,0 +1,13 @@
+{
+  "name": "pastel-pink-skies-press",
+  "private": true,
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/input.css -o ./styles.css --minify",
+    "watch:css": "npx @tailwindcss/cli -i ./src/input.css -o ./styles.css --watch",
+    "dev": "node ./scripts/dev.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.4",
+    "tailwindcss": "^4.1.4"
+  }
+}

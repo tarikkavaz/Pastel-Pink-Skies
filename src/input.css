@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shell: #fff8f6;
+  --color-shell-strong: #fff2f1;
+  --color-blush: #f7d7db;
+  --color-rose: #dc8e97;
+  --color-rose-deep: #a45b6f;
+  --color-plum-soft: #6f6071;
+  --color-plum-deep: #453947;
+  --color-gold-soft: #f8dfa5;
+  --color-ink-soft: #5f5261;
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-body: "Avenir Next", Avenir, "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-shell text-plum-deep font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-rose/25 text-plum-deep;
+  }
+}
+
+@layer components {
+  .section-wrap {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-6 lg:px-8;
+  }
+
+  .eyebrow {
+    @apply text-[0.7rem] font-medium uppercase tracking-[0.24em] text-plum-soft;
+  }
+
+  .section-title {
+    @apply font-display text-3xl leading-tight text-plum-deep sm:text-4xl lg:text-5xl;
+  }
+
+  .section-copy {
+    @apply max-w-2xl text-base leading-7 text-ink-soft sm:text-lg;
+  }
+
+  .primary-link {
+    @apply inline-flex items-center justify-center rounded-md bg-plum-deep px-5 py-3 text-sm font-semibold text-white transition duration-300 hover:-translate-y-0.5 hover:bg-rose-deep focus:outline-none focus:ring-2 focus:ring-rose focus:ring-offset-2 focus:ring-offset-transparent;
+  }
+
+  .secondary-link {
+    @apply inline-flex items-center justify-center rounded-md border border-white/45 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition duration-300 hover:-translate-y-0.5 hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60 focus:ring-offset-2 focus:ring-offset-transparent;
+  }
+
+  .catalog-link {
+    @apply inline-flex items-center text-sm font-semibold text-rose-deep transition duration-300 hover:text-plum-deep;
+  }
+
+  .stat-value {
+    @apply font-display text-3xl text-plum-deep sm:text-4xl;
+  }
+}
+
+@layer utilities {
+  .hero-wash {
+    background:
+      linear-gradient(180deg, rgba(54, 41, 60, 0.18), rgba(54, 41, 60, 0.62)),
+      linear-gradient(120deg, rgba(255, 230, 217, 0.26), rgba(254, 199, 210, 0.1));
+  }
+
+  .soft-panel {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.76), rgba(255, 250, 249, 0.92));
+  }
+}
