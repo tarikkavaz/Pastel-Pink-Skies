@@ -1,0 +1,23 @@
+{
+  "name": "Pastel Pink Skies Press",
+  "short_name": "Pastel Pink…",
+  "description": "Independent children's publishing with heart, character, and long-term series potential.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0e1017",
+  "icons": [
+    {
+      "src": "192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
